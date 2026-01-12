@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    body { font-family: 'Poppins', sans-serif; }
+  </style>
+</head>
+<body class="bg-gradient-to-br from-slate-100 to-slate-200 text-gray-800">
+
+  <!-- Navigation -->
+  <nav class="bg-white/80 backdrop-blur shadow fixed w-full top-0 z-10">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-xl font-semibold tracking-wide">Justin Oliver Gagasa</h1>
+      <div class="space-x-6 text-sm font-medium">
+        <a href="#home" class="hover:text-indigo-600">Home</a>
+        <a href="#about" class="hover:text-indigo-600">About</a>
+        <a href="#projects" class="hover:text-indigo-600">Projects</a>
+        <a href="#contacts" class="hover:text-indigo-600">Contacts</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero / Home -->
+  <section id="home" class="pt-32 pb-24">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-14 items-center">
+      <div>
+        <h2 class="text-5xl font-bold mb-6 leading-tight">
+          Hi, I'm <span class="text-indigo-600">Justin Oliver</span>
+        </h2>
+        <p class="text-gray-600 mb-8 text-lg">
+          Web Developer • Student • Design
+        </p>
+        <div class="flex flex-wrap gap-4">
+            <a href="#projects" class="inline-block bg-indigo-600 text-white px-8 py-3 rounded-lg shadow hover:bg-indigo-700 transition">
+            View Projects
+            </a>
+            <a href="JustinOliverGagasa_CV.pdf" download
+            class="inline-flex items-center gap-2 bg-gray-600 text-white px-8 py-3 rounded-lg shadow hover:bg-gray-700 transition">
+            <i data-lucide="download"></i> Download Resume
+            </a>
+        </div>
+
+      </div>
+
+      <!-- Profile Image -->
+      <div class="flex justify-center md:justify-end">
+        <div class="relative">
+          <div class="absolute inset-0 rounded-full bg-indigo-600 blur-2xl opacity-20"></div>
+          <img src="JustinOliver.jpg" alt="Profile photo"
+            class="relative w-72 h-72 md:w-80 md:h-80 rounded-full object-cover shadow-xl border-4 border-white" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="bg-white py-24">
+    <div class="max-w-4xl mx-auto px-6">
+      <h3 class="text-3xl font-semibold mb-6">About Me</h3>
+      <p class="text-gray-600 leading-relaxed text-lg">
+        I am a passionate student interested in building web-based systems and applications.
+        I aim to gain hands-on experience while exploring related areas that enhance my skills and support my growth. 
+        I enjoy contributing ideas to a team and am adaptable, ready to take on different tasks and responsibilities while continuously learning.
+      </p>
+    </div>
+  </section>
+
+  <!-- Projects -->
+<section id="projects" class="py-24">
+  <div class="max-w-6xl mx-auto px-6">
+    <h3 class="text-3xl font-semibold mb-12">Projects</h3>
+
+    <div class="grid md:grid-cols-2 gap-8">
+      <!-- TantucoCTC -->
+      <div class="bg-white p-8 rounded-xl shadow hover:shadow-lg transition">
+        <img src="tantuco-logo.png" alt="TantucoCTC Logo" class="w-20 h-20 mb-4 object-contain" />
+        <h4 class="font-semibold text-xl mb-3">TantucoCTC</h4>
+        <p class="text-gray-600 mb-4">
+          A web-based order management and delivery tracking system for Tantuco Construction and Trading Corporation.
+        </p>
+      </div>
+
+      <!-- Portfolio Website -->
+      <div class="bg-white p-8 rounded-xl shadow hover:shadow-lg transition">
+        <img src="portfolio.png" alt="Portfolio" class="w-20 h-20 mb-4 object-contain" />
+        <h4 class="font-semibold text-xl mb-3">Portfolio Website</h4>
+        <p class="text-gray-600 mb-4">
+          A personal portfolio built using HTML and Tailwind CSS.
+        </p>
+      </div>
+
+      <!-- Advertising Posters spanning both columns -->
+      <div class="bg-white p-8 rounded-xl shadow hover:shadow-lg transition md:col-span-2">
+        <div class="flex flex-wrap gap-4 mb-4">
+          <img src="Online Advertising.png" alt="Advertise1" class="w-32 h-32 object-contain" />
+          <img src="C&A Marketing.png" alt="Advertise2" class="w-32 h-32 object-contain" />
+          <img src="Email Marketing.png" alt="Advertise3" class="w-32 h-32 object-contain" />
+          <img src="Photo and Video Production.png" alt="Advertise4" class="w-32 h-32 object-contain" />
+          <img src="Social Media Management.png" alt="Advertise5" class="w-32 h-32 object-contain" />
+          <img src="Website Development (1).png" alt="Advertise6" class="w-32 h-32 object-contain" />
+        </div>
+        
+        <h4 class="font-semibold text-xl mb-3">Advertising Posters</h4>
+        <p class="text-gray-600 mb-4">
+          Advertising Posters using IbisPaint, Canva and Adobe Illustrator.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+  <!-- Contact -->
+  <section id="contacts" class="bg-white py-24">
+    <div class="max-w-4xl mx-auto px-6">
+      <h3 class="text-3xl font-semibold mb-8">Contacts</h3>
+
+      <div class="grid sm:grid-cols-2 gap-6 text-gray-700 text-lg">
+
+        <div class="flex items-center gap-4 bg-slate-50 p-4 rounded-lg shadow-sm">
+          <i data-lucide="mail" class="text-indigo-600"></i>
+          <div>
+            <p class="text-sm text-gray-500">Email</p>
+            <a href="mailto:justingagasa@gmail.com" class="text-indigo-600 hover:underline">justingagasa@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4 bg-slate-50 p-4 rounded-lg shadow-sm">
+          <i data-lucide="phone" class="text-indigo-600"></i>
+          <div>
+            <p class="text-sm text-gray-500">Phone</p>
+            <p>0946 704 1086</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4 bg-slate-50 p-4 rounded-lg shadow-sm">
+          <i data-lucide="github" class="text-indigo-600"></i>
+          <div>
+            <p class="text-sm text-gray-500">GitHub</p>
+            <a href="https://github.com/JustinOliver78" target="_blank" class="text-indigo-600 hover:underline">github.com/JustinOliver78</a>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4 bg-slate-50 p-4 rounded-lg shadow-sm">
+          <i data-lucide="linkedin" class="text-indigo-600"></i>
+          <div>
+            <p class="text-sm text-gray-500">LinkedIn</p>
+            <a href="https://www.linkedin.com/in/justin-oliver-gagasa" target="_blank" class="text-indigo-600 hover:underline">linkedin.com/in/justin-oliver-gagasa</a>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4 bg-slate-50 p-4 rounded-lg shadow-sm sm:col-span-2">
+        <i data-lucide="download" class="text-indigo-600"></i>
+        <div>
+          <p class="text-sm text-gray-500">Resume</p>
+          <a href="JustinOliverGagasa_CV.pdf" download class="text-indigo-600 hover:underline">
+            Download Resume
+          </a>
+        </div>
+      </div>
+
+      <script>
+        lucide.createIcons();
+      </script>
+    </div>
+  </section>
+
+  <footer class="text-center text-sm text-gray-500 py-8">
+    © 2026 Justin Oliver Gagasa. All rights reserved.
+  </footer>
+
+</body>
+</html>
